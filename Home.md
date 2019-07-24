@@ -6,5 +6,5 @@ Welcome to the curated⁺ wiki!
 * [MVP List](https://github.com/cocoelizabeth/curated/wiki/MVP-List)
 * [Schema](https://github.com/cocoelizabeth/curated/wiki/Schema)
 * Sample State
-* Frontend rotes and components
+* Frontend routes and components
 * Backend routes
