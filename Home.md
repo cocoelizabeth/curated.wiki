@@ -4,7 +4,7 @@ Welcome to the curated⁺ wiki!
 
 [curated⁺ Live](herokuapp.com/cocoelizabeth/curated)
 * [MVP List](https://github.com/cocoelizabeth/curated/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/cocoelizabeth/curated/wiki/Schema)
 * Sample State
 * Frontend rotes and components
 * Backend routes
