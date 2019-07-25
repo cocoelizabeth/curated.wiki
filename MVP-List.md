@@ -24,6 +24,9 @@ Your home feed is a visual discovery engine, where you can find **ideas⁺** ("p
 * Logged in users can create/edit/delete collections⁺
 * Logged in users can upload ideas⁺
 * Logged in users can add other uploaded ideas⁺ to their collections⁺
+* If a user has already saved an idea, a message pops up that says "Psst! You already saved this Pin to {collection_name}"
+
+* Users can edit their profile
 * collections⁺ styling
 * ideas⁺ styling
 
@@ -32,6 +35,11 @@ Your home feed is a visual discovery engine, where you can find **ideas⁺** ("p
 A user's profile/show page consists of: 
 * First & last name, # of followers, # of followings
 * Profile photo (default auto-assigned; users can upload a custom photo)
+* Grey Plus Icon: triggers dropdown on click: Create collection, Create idea
+  - Create collection > Displays Create Collection Form, which requires collection name
+  - Adding/saving ideas
+  - Create idea > Displays Create Idea Form, which requires a collection (dropdown of options of users existing collections or create new collection), title, description, destination link (optional), drag and drop upload or upload from device
+
 * About (optional)
 * Follow/unfollow button
 
@@ -51,6 +59,7 @@ Tabs:
 ⁺Completion Date: 08/08/2019 [1 day]
 * Users have a private home feed of ideas that is populated based on the topics⁺, collections⁺, and other curators⁺ that they follow
 * Users can curate ideas⁺ from this feed onto their collections⁺ on hover
+* When a user clicks on a pin it enlarges the pin and initiates a page takeover, displaying the pin, the user who saved the pin, the name of the board it is on, the description, number of repins, save button, and a mini feed of related pins
 
 ### 7. Production README & Extra Styling
 ⁺Completion Date: 08/09/2019 [1 day]
