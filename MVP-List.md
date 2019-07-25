@@ -35,13 +35,15 @@ Your home feed is a visual discovery engine, where you can find **ideas⁺** ("p
 A user's profile/show page consists of: 
 * First & last name, # of followers, # of followings
 * Profile photo (default auto-assigned; users can upload a custom photo)
+* About (optional)
+* Follow/unfollow button
 * Grey Plus Icon: triggers dropdown on click: Create collection, Create idea
   - Create collection > Displays Create Collection Form, which requires collection name
   - Adding/saving ideas
   - Create idea > Displays Create Idea Form, which requires a collection (dropdown of options of users existing collections or create new collection), title, description, destination link (optional), drag and drop upload or upload from device
-
-* About (optional)
-* Follow/unfollow button
+* Grey Pencil Icon: triggers Edit Profile Form on click
+  - Users can change their profile photo, edit their First name, Last name, About, and Location
+  - Cancel and Done buttons will exit the form and return to profile page
 
 Tabs:
 - **collections⁺** (all of the users collections, each has a follow button)
