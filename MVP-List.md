@@ -51,13 +51,13 @@ Tabs:
 - **topics⁺** (this is hidden from other users, but users can see it on their own page)
 
 ### 5. Discover feed on home page 
-⁺Completion Date: 08/08/2019 [1 day]
+⁺Completion Date: 08/07/2019 [1 day]
 * Users have a private home feed of ideas that is populated based on the topics⁺, collections⁺, and other curators⁺ that they follow
 * Users can curate ideas⁺ from this feed onto their collections⁺ on hover
 * When a user clicks on a pin it enlarges the pin and initiates a page takeover, displaying the pin, the user who saved the pin, the name of the board it is on, the description, number of repins, save button, and a mini feed of related pins
 
 ### 6. Follows
-⁺Completion Date: 08/07/2019 [1 day]
+⁺Completion Date: 08/08/2019 [1 day]
 * Users can have followers
 * Users can follow/unfollow other users (all collections⁺)
 * Users can follow/unfollow other user's collections⁺
