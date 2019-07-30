@@ -4,15 +4,17 @@
 
 |    column name    | data type |          details          |
 |:-----------------:|:---------:|:-------------------------:|
-| `id`                |  integer  | not null, primary key     |
-| `username `         |   string  | not null, indexed, unique |
-| `email `            |   string  | not null, indexed, unique |
+| `id`                |  integer  | not null, primary key     
+| `email `            |   string  | not null, indexed, unique ||
 | `password_digest`   |   string  | not null                  |
-| `first_name`        |   string  | not null                  |
-| `last_name `        |   string  | not null                  |
 | `session_token`     |   string  | not null, indexed, unique |
+| `age `              |   integer |  |
+| `gender `           |   string  |  |
+| `location `         |   string  |                   |
+| `username `         |   string  | indexed, unique |
+| `first_name`        |   string  |                  |
+| `last_name `        |   string  |                   |
 | `profile_photo_url` |   string  |                           |
-| `location `         |   string  | not null                  |
 | `about `            |   string  |                           |
 | `created_at `       |    date   | not null                  |
 | `updated_at `       |    date   | not null                  |
