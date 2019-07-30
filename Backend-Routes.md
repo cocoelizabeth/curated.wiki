@@ -5,9 +5,8 @@
 ## API Endpoints
 ### `users`
 | HTTP Verb   	| Path                  	| Controller#Action 	| Used for                                                	|
-|-------------	|-----------------------	|-------------------	|---------------------------------------------------------
-| `GET`       	| `/users/new`      	| `users#new`       	| return an HTML signUp form                             	|
-| `POST`      	| `/users`          	| `users#create`    	| create a new user                                       	|
+|-------------	|-----------------------	|-------------------	|---------------------------------------------------------                    	|
+| `POST`      	| `/users`          	| `users#create`    	| Sign Up: create a new user                                       	|
 | `GET`       	| `/users/:id`      	| `users#show`      	| display a specific user's profile and all of its dependent components(boards & pins)                      	|
 | `GET`       	| `/users/:id/edit` 	| `users#edit`      	| return an HTML form for editProfile         	|
 | `PATCH` 	| `/users/:id`      	| `users#update`    	| update a users profile                                  	|
