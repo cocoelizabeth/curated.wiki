@@ -14,16 +14,20 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `FormContainer`
       * `SessionForm` (sign_up)
       * `Button` ("Log in")
+      * `SplashGrid`
+
 
 * **`/login`**
    * `FormContainer`
       * `SessionForm` (log_in)
       * `Button` ("Sign up")
+      * `SplashGrid`
 
 * **`/signup`**
    * `FormContainer`
       * `SessionForm` (sign_up)
       * `Button` ("Log in")
+      * `SplashGrid`
 
 **When logged in:**
 * **`/`** 
