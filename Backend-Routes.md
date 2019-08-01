@@ -34,8 +34,8 @@
 | HTTP Verb 	| Path                          	| Controller#Action 	| Used for                                   	|
 |-----------	|-------------------------------	|-------------------	|--------------------------------------------	|
 | `GET`     	| `api/ideas`                  	| `ideas#index`     	| returns all pins (discovery page)          	|
-| GET'      	| `api/ideas/:id`              	| `ideas#show`      	| returns a specific pin                     	|
-| GET'      	| `api/:user_id/ideas`         	| `ideas#index`     	| returns all of a users pins (profile page) 	|
+| `GET`      	| `api/ideas/:id`              	| `ideas#show`      	| returns a specific pin                     	|
+| `GET`      	| `api/:user_id/ideas`         	| `ideas#index`     	| returns all of a users pins (profile page) 	|
 | `GET`     	| `api/ideas/new`              	| `ideas#new`       	| return an HTML createIdea form             	|
 | `POST`    	| `api/boards/:board_id/ideas` 	| `ideas#create`    	| create a new idea on a specific board      	|
 | `GET`     	| `api/ideas/:id`              	| `ideas#show`      	| display a spefic idea                      	|
