@@ -49,11 +49,9 @@
 | `id`              |  integer  | not null, primary key     |
 | `source_url `     |   string  |not null |
 | `title `          |   string  | |
-| `collection_id`   |   string  | not null, indexed, foreign key                  |
 
 * `belongs_to: collection, foreign_key: collection_id`
 * `has_one: original_user, through: collection_id, source: curator_id`
-* `has_many: ideas, foreign_key: collection_id`
 * **has many saves - polymorphic association??**
 * **has many topics - polymorphic association??**  through joins table association with boards? topic_ids **
 * **has many related_ideas.. through: topics? - polymorphic association??**
