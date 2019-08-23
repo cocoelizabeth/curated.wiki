@@ -2,7 +2,7 @@ Welcome to the curated⁺ wiki!
 
 # curated⁺ Design Documents
 
-[curated⁺ Live](curated-app.herokuapp.com)
+[curated Live](curated-app.herokuapp.com)
 * [MVP List](https://github.com/cocoelizabeth/curated/wiki/MVP-List)
 * [Schema](https://github.com/cocoelizabeth/curated/wiki/Schema)
 * [Sample State](https://github.com/cocoelizabeth/curated/wiki/Sample-State)
